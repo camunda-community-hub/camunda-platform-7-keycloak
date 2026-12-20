@@ -186,5 +186,5 @@ export default {
 };
 ```
 
-The referenced script takes care of loading the [Keycloak Javascript adapter](https://www.keycloak.org/docs/latest/securing_apps/#_javascript_adapter) and integrates the Authorization into the Cockpit app
+The referenced script takes care of loading the [Keycloak Javascript adapter](https://www.keycloak.org/securing-apps/overview) and integrates the Authorization into the Cockpit app
 using parameters as configured in the Spring Boot config file.
